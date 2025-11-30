@@ -1,0 +1,113 @@
+{
+  "onboarding": {
+    "title": "Our initiative to bring transparency and fairness to healthcare in Bangladesh",
+    "subtitle": "Digital Healthcare Management System",
+    "joinUs": "Join Us"
+  },
+  "auth": {
+    "register": "Register",
+    "login": "Login",
+    "name": "Name",
+    "age": "Age",
+    "email": "Email",
+    "nid": "National ID Number (Optional)",
+    "phone": "Phone Number",
+    "district": "District",
+    "password": "Password",
+    "retypePassword": "Retype Password",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginHere": "Login here",
+    "phoneOrEmail": "Phone Number or Email",
+    "forgotPassword": "Forgot Password?",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "passwordMismatch": "Passwords do not match",
+    "invalidPhone": "Please enter a valid phone number"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome",
+    "features": {
+      "queue": {
+        "title": "Digital Queue + Appointment System",
+        "description": "Book appointments with doctors and view real-time queue"
+      },
+      "rareCases": {
+        "title": "Rare Case Documentation",
+        "description": "Information and treatment methods for rare medical cases"
+      },
+      "icu": {
+        "title": "ICU Availability Tracker",
+        "description": "Check ICU bed availability in real-time"
+      },
+      "blood": {
+        "title": "Blood Availability System",
+        "description": "Check blood availability by blood group"
+      },
+      "prescription": {
+        "title": "Digital Prescription + Patient History",
+        "description": "Your prescriptions, test results and medical history"
+      }
+    }
+  },
+  "appointment": {
+    "title": "Appointment",
+    "searchDoctor": "Search Doctor",
+    "bookAppointment": "Book Appointment",
+    "queue": "Queue",
+    "yourQueueNumber": "Your Queue Number",
+    "visitHours": "Visit Hours",
+    "availableDates": "Available Dates",
+    "qualifications": "Qualifications",
+    "noDoctors": "No doctors found"
+  },
+  "rareCases": {
+    "title": "Rare Case Documentation",
+    "howTreated": "How it was treated",
+    "doctor": "Doctor",
+    "date": "Date"
+  },
+  "icu": {
+    "title": "ICU Availability",
+    "searchHospital": "Search Hospital",
+    "totalBeds": "Total Beds",
+    "availableNow": "Available Now",
+    "address": "Address",
+    "contact": "Contact"
+  },
+  "blood": {
+    "title": "Blood Availability",
+    "bloodType": "Blood Type",
+    "unitsAvailable": "Units Available",
+    "lastUpdated": "Last Updated",
+    "location": "Location"
+  },
+  "prescription": {
+    "title": "Prescription & History",
+    "previousPrescriptions": "Previous Prescriptions",
+    "testResults": "Test Results",
+    "visits": "Visits",
+    "diagnoses": "Diagnoses",
+    "medicines": "Medicines",
+    "tests": "Tests",
+    "notes": "Notes",
+    "noHistory": "No history found",
+    "nidRequired": "National ID Number is required to use this feature"
+  },
+  "common": {
+    "logout": "Logout",
+    "myProfile": "My Profile",
+    "home": "Home",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "noData": "No data available"
+  }
+}
+
